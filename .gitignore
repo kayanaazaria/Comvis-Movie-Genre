@@ -1,0 +1,29 @@
+# Extracted dataset
+_comvis_dataset/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model weights and outputs
+*.h5
+*.pkl
+*.pth
+model_evaluation_summary.xlsx
